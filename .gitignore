@@ -1,0 +1,28 @@
+# Secrets & Environment Variables (CRITICAL)
+.env
+*.env
+.env.local
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.bak
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# JARVIS Runtime Data & Memory (Personal DB & Recordings)
+data/memory.db
+data/*.wav
+data/logs/
+data/vision/screenshots/
+data/vision/webcam/
+temp_*.wav
+temp_*.py
+
+# OS Metadata
+.DS_Store
+Thumbs.db
